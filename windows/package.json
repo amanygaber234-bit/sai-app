@@ -1,0 +1,3 @@
+{"name":"sai","version":"1.0.0","main":"main.js","description":"SAI office","author":"SAI",
+"devDependencies":{"electron":"31.7.7","electron-builder":"24.13.3"},
+"build":{"appId":"com.sai.office","productName":"SAI","files":["main.js","index.html"],"win":{"target":"nsis"}}}

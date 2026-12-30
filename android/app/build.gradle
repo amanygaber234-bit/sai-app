@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.taameer.office'
+  compileSdk 34
+  defaultConfig { applicationId 'com.sai.office'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+  signingConfigs { office { storeFile file('office.jks'); storePassword 'taameer123'; keyAlias 'office'; keyPassword 'taameer123' } }
+  buildTypes { debug { signingConfig signingConfigs.office } }
+}
